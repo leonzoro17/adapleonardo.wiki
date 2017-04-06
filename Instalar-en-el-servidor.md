@@ -82,7 +82,7 @@ La herramienta de creación de Adapt está alojada aquí en GitHub. Necesita una
 Ejecutar el siguiente comando creará una carpeta denominada "adapt_authoring" que contendrá el código fuente del proyecto. Utilice el símbolo del sistema para navegar hasta una carpeta en la que desea que se cree. A continuación, ejecute el siguiente comando. 
 git clone https://github.com/leonzoro17/adapleonardo.git
 
-#  3. Instale los paquetes npm requeridos
+# #  3. Instale los paquetes npm requeridos
 
 Es esencial que compruebe que el servicio MongoDB se ha iniciado y se está ejecutando. La instalación fallará si el servicio MongoDB se ha detenido. (Si instaló en Linux, el servicio debería iniciarse automáticamente, es posible que los usuarios de OSX tengan que ejecutar manualmente mongod desde un terminal.Los usuarios de Windows pueden tener que iniciarlo manualmente, verifique utilizando la ficha Servicios del Administrador de tareas.)
 
@@ -92,7 +92,7 @@ npm install --production
 Nota: La opción --production evita la instalación de PhantomJS. PhantomJS no es necesario ni útil para crear cursos. Los desarrolladores de software que quieran incluirlo deben omitir la opción --production .
 Se paciente; Puede tardar unos minutos en completarse. Si se produce algún error, lea la salida. Determine si se olvidó de instalar uno de los requisitos previos o si no se instaló correctamente. Si necesita ayuda para solucionar problemas, consulte el foro de debate técnico de la comunidad Adapt . Si este script se completa correctamente, puede ejecutar el script de instalación.
 
- 4. Ejecute el script de instalación
+#  4. Ejecute el script de instalación
 
 El guión final le ayudará a configurar la herramienta de creación. La mayoría de las preguntas de configuración aparecerán con una respuesta predeterminada ya establecida. Y la mayoría de las veces sólo puede aceptar los valores predeterminados presionando la tecla Intro. La única entrada que debe proporcionar es una dirección de correo electrónico y una contraseña para la cuenta de superusuario. (Las preguntas sobre la cuenta de superusuario no son las mismas que el servicio SMTP o el inquilino maestro). La dirección de correo electrónico y la contraseña del superusuario se utilizarán para iniciar sesión en la herramienta de creación.
 
@@ -108,17 +108,17 @@ Done, without errors.
 Y se le indicará que 
 Run the command 'node server' (or 'foreman start' if using heroku toolbelt) to start your instance.
 
- 5. Ejecute la aplicación
+#  5. Ejecute la aplicación
 
 Primero vas a iniciar el servidor web que viene con Node; Y luego vas a usar un navegador para acceder a la herramienta de creación.
 
-Ejecute el siguiente comando. node server 
+# Ejecute el siguiente comando. node server 
 A medida que se inicia el servidor, se mostrará en el terminal: 
 Server started listening on port 5000 
 Si su servidor está escuchando en un puerto diferente, tome nota de ello. (Para detener el servidor, haga que el terminal sea la ventana activa, luego presione Ctrl + C. )
 
 Ahora abra su navegador web favorito (compatible con los estándares). En el tipo de barra de direcciones: 
-localhost:5000 (Si su servidor está escuchando en un puerto diferente, sustituya ese número por 5000.) 
+# localhost:5000 (Si su servidor está escuchando en un puerto diferente, sustituya ese número por 5000.) 
 Pulse Intro.
 
 Cuando aparezca la página de inicio de sesión, introduzca la dirección de correo electrónico y la contraseña del superusuario.
